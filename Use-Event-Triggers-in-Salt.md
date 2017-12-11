@@ -1,8 +1,4 @@
 # Introduction
-This is only a draft. It contains only a high-level plan of the guide.
-I'll rewrite it after initial approve.
-
-You can take a look at my previous article, "[Configure and use salt-ssh](https://www.linode.com/docs/applications/configuration-management/configure-and-use-salt-ssh)", demonstrating my expertise.
 
 
 # Before you begin
@@ -10,8 +6,10 @@ You can take a look at my previous article, "[Configure and use salt-ssh](https:
 
 # Event system
 - Description of event system is.
+--Event data structure
 - Sending test events from minions
 - Receiving events
+--Monitoring all events from console
 
 
 # Reactor
